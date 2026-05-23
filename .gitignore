@@ -1,0 +1,10 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+tfplan
+plan_output.txt
+*.tfvars
+.terraform.lock.hcl
+__pycache__/
+*.pyc
+.env
